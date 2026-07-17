@@ -1,0 +1,126 @@
+@font-face {
+    font-family: extra;
+    src: url(./Poppins-ExtraBold.ttf);
+}
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+/* body{
+    overflow: auto; 
+} */
+.page{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    position: relative;
+    display: flex;
+
+   
+
+}
+.box1{
+    height: 100%;
+    width: 100%;
+    background-color: #FAE8B6;
+    position: relative;
+    overflow: hidden;
+        
+}
+.box2{
+    height: 100%;
+    width: 68%;
+    background-color: #F7C40A;  
+
+    
+}
+.logo{
+    height: 40px;
+    width: 200px;
+    position: absolute;
+    top: 20px;
+
+}
+.logo img{
+    width: 200px;
+    height: auto;
+    
+ }
+.pikachu{
+    
+    position: absolute;
+    left: 55%;
+    top: 20%;
+
+}
+#basic{
+     position: absolute;
+     top: 25%;
+     left: 4%;
+     letter-spacing: 5px;
+     
+} 
+h1{
+    font-size: 100px;
+    font-family: extra;
+    font-weight: 900;
+    position: absolute;
+    top: 28%;
+    left: 4%;
+}
+#discription{
+    position: absolute;
+    top: 45%;
+    left: 4%;
+    letter-spacing: 2px;
+    font-weight: 400px;
+}
+.pokemon{
+    height: 200px;
+    width: 300px;
+    left: 20px;
+    position: absolute;
+    filter: grayscale(100%);
+    opacity: 0.3;
+    top: 65%;
+}
+ .box1{
+    position: relative;
+}
+
+.nav{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    z-index: 100;
+}
+
+.nav i{
+    font-size: 40px;
+}
+.dots{
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ffc107;
+}
+
+.dot.active{
+    background-color: #000;
+}
